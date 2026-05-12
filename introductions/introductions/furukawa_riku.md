@@ -1,0 +1,1 @@
+デジタル戦略T furukawa riku
